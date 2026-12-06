@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/njie_raif_CW06/static/css/main.5a04ea21.css",
-    "main.js": "/njie_raif_CW06/static/js/main.61953bb6.js",
-    "static/media/glyphicons-halflings-regular.svg": "/njie_raif_CW06/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
-    "static/media/glyphicons-halflings-regular.ttf": "/njie_raif_CW06/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
-    "static/media/glyphicons-halflings-regular.woff": "/njie_raif_CW06/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
-    "static/media/glyphicons-halflings-regular.eot": "/njie_raif_CW06/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
-    "static/media/glyphicons-halflings-regular.woff2": "/njie_raif_CW06/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
-    "index.html": "/njie_raif_CW06/index.html",
-    "main.5a04ea21.css.map": "/njie_raif_CW06/static/css/main.5a04ea21.css.map",
-    "main.61953bb6.js.map": "/njie_raif_CW06/static/js/main.61953bb6.js.map"
+    "main.css": "/njie_raif_cw06/static/css/main.fb1eef23.css",
+    "main.js": "/njie_raif_cw06/static/js/main.61953bb6.js",
+    "static/media/glyphicons-halflings-regular.svg": "/njie_raif_cw06/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/njie_raif_cw06/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/njie_raif_cw06/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/njie_raif_cw06/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/njie_raif_cw06/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/njie_raif_cw06/index.html",
+    "main.fb1eef23.css.map": "/njie_raif_cw06/static/css/main.fb1eef23.css.map",
+    "main.61953bb6.js.map": "/njie_raif_cw06/static/js/main.61953bb6.js.map"
   },
   "entrypoints": [
-    "static/css/main.5a04ea21.css",
+    "static/css/main.fb1eef23.css",
     "static/js/main.61953bb6.js"
   ]
 }
